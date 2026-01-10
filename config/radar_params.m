@@ -48,8 +48,8 @@ function params = radar_params()
     % Maximum unambiguous velocity (m/s)
     params.v_max = params.lambda / (4 * params.Tchirp);
     
-    % Default SNR (dB)
-    params.SNR_dB = 15;
+    % Default SNR (dB) - increased for better visibility
+    params.SNR_dB = 25;  % Higher SNR for clearer peaks
     
 end
 
